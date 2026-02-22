@@ -1,0 +1,6 @@
+/target/
+tasks.txt
+
+.idea/
+.vscode/
+*.iml
